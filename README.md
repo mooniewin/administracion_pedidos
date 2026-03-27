@@ -54,16 +54,3 @@ Al seleccionar un pedido se realiza una petición al servicio REST para obtener 
 
 El total del pedido se calcula dinámicamente en el frontend utilizando JavaScript.
 
----
-
-## ▶️ Cómo ejecutar el proyecto
-
-1. Ejecutar la base de datos en MySQL.
-2. Levantar el proyecto **shein-rest** en el servidor (Tomcat / Glassfish).
-3. Abrir el archivo `index.html` del proyecto **shein-front** en el navegador.
-
----
-
-## 👩‍💻 Autor
-
-Proyecto desarrollado como práctica académica para el aprendizaje de arquitectura multicapa, consumo de APIs y desarrollo web.

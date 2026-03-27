@@ -1,0 +1,22 @@
+/* 
+    Created on : 26 mar 2026, 18:56:22
+    Author     : emont
+*/
+
+.text-purple{
+    color: purple;
+}
+
+.btn-purple{
+    background-color: purple;
+    color: white;
+}
+
+.btn-purple:hover{
+    background-color: #5a0080;
+}
+
+.thead-purple{
+    background-color: #6f42c1;
+    color: white;
+}
